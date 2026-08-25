@@ -1,0 +1,1 @@
+# Generative_AI__Fresh_and_Rotten_Fruits_Classification_Using_CNN_and_Transfer_Learning_-.
